@@ -1,0 +1,13 @@
+.env
+
+# Maven build output
+target/
+*/target/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.iml
+
+# macOS metadata
+.DS_Store

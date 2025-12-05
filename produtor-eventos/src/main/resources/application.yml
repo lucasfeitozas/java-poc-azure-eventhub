@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: produtor-eventos
+
+server:
+  port: 8080
+
+azure:
+  eventhubs:
+    connection-string: ${AZURE_EVENTHUB_CONNECTION_STRING}
+    event-hub-name: ${AZURE_EVENTHUB_NAME}

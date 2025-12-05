@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: consumidor-eventos
+
+azure:
+  eventhubs:
+    connection-string: ${AZURE_EVENTHUB_CONNECTION_STRING}
+    event-hub-name: ${AZURE_EVENTHUB_NAME}
+  storage:
+    connection-string: ${AZURE_STORAGE_CONNECTION_STRING}
+    container-name: ${AZURE_STORAGE_CONTAINER_NAME}
